@@ -1,0 +1,1 @@
+target_freq = 0; en_val = 1; sim('MotorXploer', 'StopTime', '0.1');
